@@ -14,7 +14,7 @@ This project focuses on frontend development, responsive design and UI component
 
 # ✨ Features
 
--Display a list of books with details
+- Display a list of books with details
 - Users can submit book reviews
 - View reviews posted by other users
 - Responsive layout for different screen sizes
